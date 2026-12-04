@@ -37,6 +37,12 @@ import numpy as np
 import pandas as pd
 import requests
 
+# Kickoff times seen by the fixture fetch, keyed the way the board keys a match:
+# "league|YYYY-MM-DD|home|away" -> ISO time in UTC. The fixture rows keep only a UTC date, and
+# an evening match in the Americas is already tomorrow in UTC, so the weekday shown on
+# Discord is worked out from this time in Alberta time (daily_soccer.day_tag).
+KICKOFF = {}
+
 VERSION = "2026-09-16"
 
 # ESPN 403s any custom User-Agent. See the note in espn_roster.py.
@@ -266,6 +272,7 @@ def fixtures(m, divs, alias_path, horizon_days, timeout=45):
                 out.append({"league": league,
                             "date": pd.Timestamp(e["date"]).tz_localize(None).normalize(),
                             "HomeTeam": hn, "AwayTeam": an})
+                KICKOFF[f"{league}|{pd.Timestamp(e['date']).tz_localize(None):%Y-%m-%d}|{hn}|{an}"] = e["date"]
     if skipped:
         print(f"  {len(skipped)} Big 5 fixture(s) skipped, club names not matched:")
         for x in skipped[:6]:
