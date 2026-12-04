@@ -27,6 +27,28 @@ import big5_espn as B5
 import freshness as FR
 import mbm_checks as CHK
 
+
+def day_tag(gid, date_s):
+    """Weekday for a board row in Alberta time, e.g. 'Sat'.
+
+    Uses the kickoff time the fixture fetch saw (AM.KICKOFF / B5.KICKOFF) so a Saturday-night
+    Liga MX match is not labelled Sunday just because it is already Sunday in UTC. A match
+    with no stored time, which is any fixture that came from the football-data feed, falls
+    back to the row's own date."""
+    k = AM.KICKOFF.get(gid) or B5.KICKOFF.get(gid)
+    try:
+        if k:
+            from zoneinfo import ZoneInfo
+            t = pd.Timestamp(k)
+            t = t.tz_localize("UTC") if t.tzinfo is None else t
+            return t.tz_convert(ZoneInfo("America/Edmonton")).strftime("%a")
+    except Exception:
+        pass
+    try:
+        return pd.Timestamp(str(date_s)[:10]).strftime("%a")
+    except Exception:
+        return "?"
+
 # Shared files must be at least this new. A minimum rather than an exact match, so a later
 # improvement to a shared file does not force an edit here. Raise it only for a change this
 # runner depends on.
@@ -594,6 +616,8 @@ def run():
     if entries:
         wg = max([len(x[1]) for x in entries] + [10])
         wp = max([len(x[2]) for x in entries] + [8])
+        entries = [(d_, f"{gm} ({day_tag(gid, d_)})", pk, q, gid) for d_, gm, pk, q, gid in entries]
+        wg = max([len(x[1]) for x in entries] + [10])
         for d_, gm, pk, q, gid in entries:
             if BF.min_odds(q) < BF.PRICE_FLOOR:
                 skipped += 1

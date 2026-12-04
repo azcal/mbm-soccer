@@ -52,6 +52,12 @@ ESPN_H = {}
 SRC = {"USA": "MLS", "MEX": "LigaMX", "BRA": "Brasileirao"}
 ESPN_SLUG = {"MLS": "usa.1", "LigaMX": "mex.1", "Brasileirao": "bra.1"}
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/soccer"
+
+# Kickoff times seen by the fixture fetch, keyed the way the board keys a match:
+# "league|YYYY-MM-DD|home|away" -> ISO time in UTC. The fixture rows keep only a UTC date, and
+# an evening match in the Americas is already tomorrow in UTC, so the weekday shown on
+# Discord is worked out from this time in Alberta time (daily_soccer.day_tag).
+KICKOFF = {}
 FD = "https://www.football-data.co.uk/new"
 
 # Shots are absent from every one of these leagues, so `sot_d` and `sh_d` sit at exactly
@@ -169,6 +175,7 @@ def fetch_fixtures(known, alias, horizon_days=2, leagues=None):
                 continue
             rows.append({"league": lg, "date": pd.Timestamp(e["date"]).tz_localize(None).normalize(),
                          "HomeTeam": h, "AwayTeam": a})
+            KICKOFF[f"{lg}|{pd.Timestamp(e['date']).tz_localize(None):%Y-%m-%d}|{h}|{a}"] = e["date"]
     if unmapped:
         print(f"  {len(unmapped)} fixture(s) skipped, club names not matched. Add these to "
               f"the alias file:")
