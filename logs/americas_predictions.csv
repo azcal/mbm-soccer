@@ -1,14 +1,14 @@
 id,date,league,home,away,p_home,p_elo,boarded,model,result
-Brasileirao|2026-08-09|Bragantino|Corinthians,2026-08-09,Brasileirao,Bragantino,Corinthians,0.6421614548685087,0.6174234207144493,1,v1,0.0
-Brasileirao|2026-08-09|Palmeiras|Internacional,2026-08-09,Brasileirao,Palmeiras,Internacional,0.8639806308207783,0.8072136527581957,1,v1,-1.0
-Brasileirao|2026-08-09|Santos|Athletico-PR,2026-08-09,Brasileirao,Santos,Athletico-PR,0.5594827003047634,0.5955745379479029,1,v1,0.0
-Brasileirao|2026-08-09|Cruzeiro|Mirassol,2026-08-09,Brasileirao,Cruzeiro,Mirassol,0.7079134322651449,0.6909195788200405,1,v1,1.0
-Brasileirao|2026-08-09|Bahia|Vasco,2026-08-09,Brasileirao,Bahia,Vasco,0.7680758097081581,0.7123662068370065,1,v1,-1.0
-Brasileirao|2026-08-09|Flamengo RJ|Vitoria,2026-08-09,Brasileirao,Flamengo RJ,Vitoria,0.8692169635545319,0.7837084577918649,1,v1,1.0
-Brasileirao|2026-08-15|Fluminense|Palmeiras,2026-08-15,Brasileirao,Fluminense,Palmeiras,0.5244633492473997,0.5175086609537918,1,v1,1.0
-Brasileirao|2026-08-15|Athletico-PR|Bragantino,2026-08-15,Brasileirao,Athletico-PR,Bragantino,0.7347489471581343,0.6250494531581241,1,v1,-1.0
-Brasileirao|2026-08-16|Chapecoense-SC|Bahia,2026-08-16,Brasileirao,Chapecoense-SC,Bahia,0.3926122669271658,0.4104696259515089,1,v1,-1.0
-Brasileirao|2026-08-16|Sao Paulo|Coritiba,2026-08-16,Brasileirao,Sao Paulo,Coritiba,0.6999962365309019,0.6785703334087796,1,v1,-1.0
+Brasileirao|2026-08-09|Bragantino|Corinthians,2026-08-09,Brasileirao,Bragantino,Corinthians,0.6421614548685087,0.6174234207144493,1,v1,
+Brasileirao|2026-08-09|Palmeiras|Internacional,2026-08-09,Brasileirao,Palmeiras,Internacional,0.8639806308207783,0.8072136527581957,1,v1,
+Brasileirao|2026-08-09|Santos|Athletico-PR,2026-08-09,Brasileirao,Santos,Athletico-PR,0.5594827003047634,0.5955745379479029,1,v1,
+Brasileirao|2026-08-09|Cruzeiro|Mirassol,2026-08-09,Brasileirao,Cruzeiro,Mirassol,0.7079134322651449,0.6909195788200405,1,v1,
+Brasileirao|2026-08-09|Bahia|Vasco,2026-08-09,Brasileirao,Bahia,Vasco,0.7680758097081581,0.7123662068370065,1,v1,
+Brasileirao|2026-08-09|Flamengo RJ|Vitoria,2026-08-09,Brasileirao,Flamengo RJ,Vitoria,0.8692169635545319,0.7837084577918649,1,v1,
+Brasileirao|2026-08-15|Fluminense|Palmeiras,2026-08-15,Brasileirao,Fluminense,Palmeiras,0.5244633492473997,0.5175086609537918,1,v1,
+Brasileirao|2026-08-15|Athletico-PR|Bragantino,2026-08-15,Brasileirao,Athletico-PR,Bragantino,0.7347489471581343,0.6250494531581241,1,v1,
+Brasileirao|2026-08-16|Chapecoense-SC|Bahia,2026-08-16,Brasileirao,Chapecoense-SC,Bahia,0.3926122669271658,0.4104696259515089,1,v1,
+Brasileirao|2026-08-16|Sao Paulo|Coritiba,2026-08-16,Brasileirao,Sao Paulo,Coritiba,0.6999962365309019,0.6785703334087796,1,v1,
 LigaMX|2026-08-15|Atlante|Toluca,2026-08-15,LigaMX,Atlante,Toluca,0.3631234024452632,0.4061738913973858,1,v1,
 LigaMX|2026-08-16|Atlas|Tigres UANL,2026-08-16,LigaMX,Atlas,Tigres UANL,0.4678655741405567,0.5631985984361552,1,v1,1.0
 LigaMX|2026-08-16|Monterrey|Juarez,2026-08-16,LigaMX,Monterrey,Juarez,0.7308883551874483,0.7176199811601709,1,v1,1.0
@@ -23,11 +23,11 @@ MLS|2026-08-16|Colorado Rapids|Sporting Kansas City,2026-08-16,MLS,Colorado Rapi
 MLS|2026-08-16|Real Salt Lake|Minnesota United,2026-08-16,MLS,Real Salt Lake,Minnesota United,0.6550943131407193,0.6173890819180932,0,v1-retired,-1.0
 MLS|2026-08-16|Los Angeles FC|San Diego FC,2026-08-16,MLS,Los Angeles FC,San Diego FC,0.7618150549825972,0.7268784374755102,0,v1-retired,0.0
 MLS|2026-08-16|San Jose Earthquakes|St. Louis City,2026-08-16,MLS,San Jose Earthquakes,St. Louis City,0.720339092293532,0.6532349495859792,0,v1-retired,0.0
-Brasileirao|2026-08-16|Atletico-MG|Gremio,2026-08-16,Brasileirao,Atletico-MG,Gremio,0.6913313563052328,0.658809545060517,1,v1,1.0
-Brasileirao|2026-08-16|Vasco|Santos,2026-08-16,Brasileirao,Vasco,Santos,0.6519633165448145,0.638013770966845,1,v1,0.0
-Brasileirao|2026-08-16|Mirassol|Flamengo RJ,2026-08-16,Brasileirao,Mirassol,Flamengo RJ,0.431357876416623,0.4418420506954753,1,v1,0.0
-Brasileirao|2026-08-16|Vitoria|Botafogo RJ,2026-08-16,Brasileirao,Vitoria,Botafogo RJ,0.5174878192813989,0.5224477113238856,1,v1,1.0
-Brasileirao|2026-08-16|Corinthians|Cruzeiro,2026-08-16,Brasileirao,Corinthians,Cruzeiro,0.6513919144904441,0.5909970381642439,1,v1,0.0
+Brasileirao|2026-08-16|Atletico-MG|Gremio,2026-08-16,Brasileirao,Atletico-MG,Gremio,0.6913313563052328,0.658809545060517,1,v1,
+Brasileirao|2026-08-16|Vasco|Santos,2026-08-16,Brasileirao,Vasco,Santos,0.6519633165448145,0.638013770966845,1,v1,
+Brasileirao|2026-08-16|Mirassol|Flamengo RJ,2026-08-16,Brasileirao,Mirassol,Flamengo RJ,0.431357876416623,0.4418420506954753,1,v1,
+Brasileirao|2026-08-16|Vitoria|Botafogo RJ,2026-08-16,Brasileirao,Vitoria,Botafogo RJ,0.5174878192813989,0.5224477113238856,1,v1,
+Brasileirao|2026-08-16|Corinthians|Cruzeiro,2026-08-16,Brasileirao,Corinthians,Cruzeiro,0.6513919144904441,0.5909970381642439,1,v1,
 LigaMX|2026-08-16|Club America|Atl. San Luis,2026-08-16,LigaMX,Club America,Atl. San Luis,0.7557689718356552,0.7608360534350943,1,v1,
 LigaMX|2026-08-16|UNAM Pumas|Queretaro,2026-08-16,LigaMX,UNAM Pumas,Queretaro,0.7291537936780023,0.7047193042347313,1,v1,-1.0
 LigaMX|2026-08-17|Santos Laguna|Guadalajara Chivas,2026-08-17,LigaMX,Santos Laguna,Guadalajara Chivas,0.3564025572900463,0.4388300268427209,1,v1,0.0
@@ -59,9 +59,9 @@ LigaMX|2026-08-22|Queretaro|Toluca,2026-08-22,LigaMX,Queretaro,Toluca,0.42915352
 LigaMX|2026-08-22|Juarez|Club America,2026-08-22,LigaMX,Juarez,Club America,0.3545943606650752,0.4501001858296967,1,v1,0.0
 LigaMX|2026-08-22|Club Leon|Monterrey,2026-08-22,LigaMX,Club Leon,Monterrey,0.4695731204131236,0.5525721759052192,1,v1,1.0
 LigaMX|2026-08-22|Tigres UANL|Atlante,2026-08-22,LigaMX,Tigres UANL,Atlante,0.740572499135812,0.7627190278130587,1,v1,1.0
-Brasileirao|2026-08-22|Internacional|Atletico-MG,2026-08-22,Brasileirao,Internacional,Atletico-MG,0.6149412866272028,0.5719684340187767,1,v1,-1.0
+Brasileirao|2026-08-22|Internacional|Atletico-MG,2026-08-22,Brasileirao,Internacional,Atletico-MG,0.6149412866272028,0.5719684340187767,1,v1,
 Brasileirao|2026-08-22|Cruzeiro|Flamengo RJ,2026-08-22,Brasileirao,Cruzeiro,Flamengo RJ,0.4860740831471028,0.5307917755137329,1,v1,
-Brasileirao|2026-08-22|Fluminense|Remo,2026-08-22,Brasileirao,Fluminense,Remo,0.8057036345145846,0.7826544738533082,1,v1,1.0
+Brasileirao|2026-08-22|Fluminense|Remo,2026-08-22,Brasileirao,Fluminense,Remo,0.8057036345145846,0.7826544738533082,1,v1,
 LigaMX|2026-08-22|Guadalajara Chivas|Club Tijuana,2026-08-22,LigaMX,Guadalajara Chivas,Club Tijuana,0.6443611798261709,0.647945682725431,1,v1,
 LigaMX|2026-08-23|Cruz Azul|Atlas,2026-08-23,LigaMX,Cruz Azul,Atlas,0.7757349003340243,0.7439136676991245,1,v1,0.0
 LigaMX|2026-08-23|Puebla|Santos Laguna,2026-08-23,LigaMX,Puebla,Santos Laguna,0.6622923790355633,0.6666599688255618,1,v1,1.0
@@ -78,12 +78,12 @@ MLS|2026-08-23|St. Louis City|Houston Dynamo,2026-08-23,MLS,St. Louis City,Houst
 MLS|2026-08-23|Nashville SC|Columbus Crew,2026-08-23,MLS,Nashville SC,Columbus Crew,0.8090734152990678,0.7389310770254511,0,v1-retired,1.0
 MLS|2026-08-23|Austin FC|Philadelphia Union,2026-08-23,MLS,Austin FC,Philadelphia Union,0.557515322261339,0.561221627847819,0,v1-retired,-1.0
 MLS|2026-08-23|Vancouver Whitecaps|FC Dallas,2026-08-23,MLS,Vancouver Whitecaps,FC Dallas,0.7819196783212088,0.6825379705972321,0,v1-retired,1.0
-Brasileirao|2026-08-23|Palmeiras|Vasco,2026-08-23,Brasileirao,Palmeiras,Vasco,0.871849176273189,0.8173372689725291,1,v1,1.0
-Brasileirao|2026-08-23|Bragantino|Gremio,2026-08-23,Brasileirao,Bragantino,Gremio,0.6938370398723864,0.6486229202495511,1,v1,1.0
-Brasileirao|2026-08-23|Vitoria|Bahia,2026-08-23,Brasileirao,Vitoria,Bahia,0.5872526063584732,0.579865404562587,1,v1,0.0
-Brasileirao|2026-08-23|Chapecoense-SC|Sao Paulo,2026-08-23,Brasileirao,Chapecoense-SC,Sao Paulo,0.4377277535118576,0.4606432408290317,1,v1,1.0
-Brasileirao|2026-08-23|Santos|Mirassol,2026-08-23,Brasileirao,Santos,Mirassol,0.6658664999004019,0.6010534749079679,1,v1,-1.0
-Brasileirao|2026-08-23|Coritiba|Corinthians,2026-08-23,Brasileirao,Coritiba,Corinthians,0.599291573542888,0.5442998744363043,1,v1,1.0
+Brasileirao|2026-08-23|Palmeiras|Vasco,2026-08-23,Brasileirao,Palmeiras,Vasco,0.871849176273189,0.8173372689725291,1,v1,
+Brasileirao|2026-08-23|Bragantino|Gremio,2026-08-23,Brasileirao,Bragantino,Gremio,0.6938370398723864,0.6486229202495511,1,v1,
+Brasileirao|2026-08-23|Vitoria|Bahia,2026-08-23,Brasileirao,Vitoria,Bahia,0.5872526063584732,0.579865404562587,1,v1,
+Brasileirao|2026-08-23|Chapecoense-SC|Sao Paulo,2026-08-23,Brasileirao,Chapecoense-SC,Sao Paulo,0.4377277535118576,0.4606432408290317,1,v1,
+Brasileirao|2026-08-23|Santos|Mirassol,2026-08-23,Brasileirao,Santos,Mirassol,0.6658664999004019,0.6010534749079679,1,v1,
+Brasileirao|2026-08-23|Coritiba|Corinthians,2026-08-23,Brasileirao,Coritiba,Corinthians,0.599291573542888,0.5442998744363043,1,v1,
 LigaMX|2026-08-23|Atl. San Luis|Pachuca,2026-08-23,LigaMX,Atl. San Luis,Pachuca,0.4950023107023209,0.5335548048009624,1,v1,
 LigaMX|2026-08-24|UNAM Pumas|Necaxa,2026-08-24,LigaMX,UNAM Pumas,Necaxa,0.7391580545200439,0.7257110104610625,1,v1,-1.0
 MLS|2026-08-23|New England Revolution|New York City,2026-08-23,MLS,New England Revolution,New York City,0.6096783993741733,0.5752234158620302,0,v1-retired,-1.0
@@ -93,9 +93,9 @@ MLS|2026-08-29|Columbus Crew|New England Revolution,2026-08-29,MLS,Columbus Crew
 LigaMX|2026-08-29|Club Tijuana|UNAM Pumas,2026-08-29,LigaMX,Club Tijuana,UNAM Pumas,0.5684192090169922,0.6049391602728433,1,v1,1.0
 LigaMX|2026-08-29|Atlante|Club Leon,2026-08-29,LigaMX,Atlante,Club Leon,0.560489152997466,0.5319746314932866,1,v1,-1.0
 LigaMX|2026-08-29|Necaxa|Cruz Azul,2026-08-29,LigaMX,Necaxa,Cruz Azul,0.444497409354746,0.4721228058577823,1,v1,0.0
-Brasileirao|2026-08-29|Atletico-MG|Vitoria,2026-08-29,Brasileirao,Atletico-MG,Vitoria,0.7534073923652846,0.6793954794093403,1,v1,1.0
+Brasileirao|2026-08-29|Atletico-MG|Vitoria,2026-08-29,Brasileirao,Atletico-MG,Vitoria,0.7534073923652846,0.6793954794093403,1,v1,
 Brasileirao|2026-08-29|Sao Paulo|Bragantino,2026-08-29,Brasileirao,Sao Paulo,Bragantino,0.638550667934267,0.5936556115220635,1,v1,
-Brasileirao|2026-08-30|Vasco|Cruzeiro,2026-08-30,Brasileirao,Vasco,Cruzeiro,0.4902312913340197,0.4607209934582794,1,v1,1.0
+Brasileirao|2026-08-30|Vasco|Cruzeiro,2026-08-30,Brasileirao,Vasco,Cruzeiro,0.4902312913340197,0.4607209934582794,1,v1,
 LigaMX|2026-08-29|Atlas|Queretaro,2026-08-29,LigaMX,Atlas,Queretaro,0.6396389887333045,0.6602082954285233,1,v1,
 LigaMX|2026-08-29|Pachuca|Guadalajara Chivas,2026-08-29,LigaMX,Pachuca,Guadalajara Chivas,0.5572236785536995,0.5776084792384059,1,v1,
 LigaMX|2026-08-30|Club America|Puebla,2026-08-30,LigaMX,Club America,Puebla,0.8297773485988331,0.7895854005438656,1,v1,1.0
@@ -113,12 +113,12 @@ MLS|2026-08-30|Nashville SC|FC Cincinnati,2026-08-30,MLS,Nashville SC,FC Cincinn
 MLS|2026-08-30|Minnesota United|Orlando City,2026-08-30,MLS,Minnesota United,Orlando City,0.7313056431411633,0.6450875200141429,0,v1-retired,-1.0
 MLS|2026-08-30|Houston Dynamo|San Jose Earthquakes,2026-08-30,MLS,Houston Dynamo,San Jose Earthquakes,0.7042728751570678,0.6990400927931161,0,v1-retired,-1.0
 MLS|2026-08-30|Sporting Kansas City|Vancouver Whitecaps,2026-08-30,MLS,Sporting Kansas City,Vancouver Whitecaps,0.2271392148887323,0.3687707455597886,0,v1-retired,0.0
-Brasileirao|2026-08-30|Athletico-PR|Fluminense,2026-08-30,Brasileirao,Athletico-PR,Fluminense,0.6725741527929215,0.5449254836841411,1,v1,-1.0
-Brasileirao|2026-08-30|Corinthians|Santos,2026-08-30,Brasileirao,Corinthians,Santos,0.7122704561713089,0.6842098776434271,1,v1,0.0
-Brasileirao|2026-08-30|Flamengo RJ|Botafogo RJ,2026-08-30,Brasileirao,Flamengo RJ,Botafogo RJ,0.8041228920091373,0.7319411217028249,1,v1,1.0
-Brasileirao|2026-08-30|Gremio|Chapecoense-SC,2026-08-30,Brasileirao,Gremio,Chapecoense-SC,0.8089718539657452,0.7453399337876199,1,v1,1.0
-Brasileirao|2026-08-30|Mirassol|Palmeiras,2026-08-30,Brasileirao,Mirassol,Palmeiras,0.4198723528354747,0.4273469025587197,1,v1,-1.0
-Brasileirao|2026-08-30|Bahia|Internacional,2026-08-30,Brasileirao,Bahia,Internacional,0.7337776566813984,0.6962060527851381,1,v1,1.0
+Brasileirao|2026-08-30|Athletico-PR|Fluminense,2026-08-30,Brasileirao,Athletico-PR,Fluminense,0.6725741527929215,0.5449254836841411,1,v1,
+Brasileirao|2026-08-30|Corinthians|Santos,2026-08-30,Brasileirao,Corinthians,Santos,0.7122704561713089,0.6842098776434271,1,v1,
+Brasileirao|2026-08-30|Flamengo RJ|Botafogo RJ,2026-08-30,Brasileirao,Flamengo RJ,Botafogo RJ,0.8041228920091373,0.7319411217028249,1,v1,
+Brasileirao|2026-08-30|Gremio|Chapecoense-SC,2026-08-30,Brasileirao,Gremio,Chapecoense-SC,0.8089718539657452,0.7453399337876199,1,v1,
+Brasileirao|2026-08-30|Mirassol|Palmeiras,2026-08-30,Brasileirao,Mirassol,Palmeiras,0.4198723528354747,0.4273469025587197,1,v1,
+Brasileirao|2026-08-30|Bahia|Internacional,2026-08-30,Brasileirao,Bahia,Internacional,0.7337776566813984,0.6962060527851381,1,v1,
 LigaMX|2026-08-31|Monterrey|Atl. San Luis,2026-08-31,LigaMX,Monterrey,Atl. San Luis,0.7168666427052803,0.7133026450661692,1,v1,0.0
 LigaMX|2026-08-31|Toluca|Juarez,2026-08-31,LigaMX,Toluca,Juarez,0.846919218258775,0.7892736377899999,1,v1,1.0
 MLS|2026-08-30|St. Louis City|FC Dallas,2026-08-30,MLS,St. Louis City,FC Dallas,0.624291225397232,0.5910774938029248,0,v1-retired,
@@ -128,13 +128,13 @@ LigaMX|2026-09-05|Queretaro|Monterrey,2026-09-05,LigaMX,Queretaro,Monterrey,0.56
 LigaMX|2026-09-05|Puebla|Toluca,2026-09-05,LigaMX,Puebla,Toluca,0.293282952630218,0.4191496148557986,1,v1,
 LigaMX|2026-09-06|UNAM Pumas|Club Leon,2026-09-06,LigaMX,UNAM Pumas,Club Leon,0.7538890370905519,0.6984882185445938,1,v1,
 LigaMX|2026-09-06|Club America|Club Tijuana,2026-09-06,LigaMX,Club America,Club Tijuana,0.7075783984187577,0.6879805559948091,1,v1,
-Brasileirao|2026-09-02|Flamengo RJ|Mirassol,2026-09-02,Brasileirao,Flamengo RJ,Mirassol,0.8667083371269236,0.7886350853542914,1,v1,1.0
+Brasileirao|2026-09-02|Flamengo RJ|Mirassol,2026-09-02,Brasileirao,Flamengo RJ,Mirassol,0.8667083371269236,0.7886350853542914,1,v1,
 LigaMX|2026-09-07|Cruz Azul|Santos Laguna,2026-09-07,LigaMX,Cruz Azul,Santos Laguna,0.8657494787865566,0.834105685794308,1,v1,1.0
 LigaMX|2026-09-05|Juarez|Pachuca,2026-09-05,LigaMX,Juarez,Pachuca,0.4132130394941847,0.5106257536681194,1,v1,0.0
 MLS|2026-09-04|New York City|Nashville SC,2026-09-04,MLS,New York City,Nashville SC,0.5307723314774291,0.5294658601060732,0,v1-retired,
-Brasileirao|2026-09-05|Bragantino|Bahia,2026-09-05,Brasileirao,Bragantino,Bahia,0.6305375885242331,0.5746370482681915,1,v1,0.0
-Brasileirao|2026-09-05|Sao Paulo|Atletico-MG,2026-09-05,Brasileirao,Sao Paulo,Atletico-MG,0.626375562415137,0.5756345683646625,1,v1,1.0
-Brasileirao|2026-09-06|Fluminense|Vasco,2026-09-06,Brasileirao,Fluminense,Vasco,0.8069582643160967,0.7559460465096358,1,v1,1.0
+Brasileirao|2026-09-05|Bragantino|Bahia,2026-09-05,Brasileirao,Bragantino,Bahia,0.6305375885242331,0.5746370482681915,1,v1,
+Brasileirao|2026-09-05|Sao Paulo|Atletico-MG,2026-09-05,Brasileirao,Sao Paulo,Atletico-MG,0.626375562415137,0.5756345683646625,1,v1,
+Brasileirao|2026-09-06|Fluminense|Vasco,2026-09-06,Brasileirao,Fluminense,Vasco,0.8069582643160967,0.7559460465096358,1,v1,
 LigaMX|2026-09-05|Atl. San Luis|Guadalajara Chivas,2026-09-05,LigaMX,Atl. San Luis,Guadalajara Chivas,0.456274792238961,0.495418077303749,1,v1,
 LigaMX|2026-09-06|Atlas|Atlante,2026-09-06,LigaMX,Atlas,Atlante,0.692369465908588,0.7343268581911341,1,v1,-1.0
 LigaMX|2026-09-06|Tigres UANL|Necaxa,2026-09-06,LigaMX,Tigres UANL,Necaxa,0.7619168455369973,0.7131371508166695,1,v1,-1.0
@@ -152,12 +152,12 @@ MLS|2026-09-06|Portland Timbers|Minnesota United,2026-09-06,MLS,Portland Timbers
 MLS|2026-09-06|FC Dallas|Sporting Kansas City,2026-09-06,MLS,FC Dallas,Sporting Kansas City,0.8714013502973316,0.7875389024448783,0,v1-retired,1.0
 MLS|2026-09-06|Austin FC|San Jose Earthquakes,2026-09-06,MLS,Austin FC,San Jose Earthquakes,0.5830723577313163,0.6131856734934356,0,v1-retired,-1.0
 MLS|2026-09-06|Seattle Sounders|New York Red Bulls,2026-09-06,MLS,Seattle Sounders,New York Red Bulls,0.7423585055296018,0.6796745260270469,0,v1-retired,-1.0
-Brasileirao|2026-09-06|Coritiba|Mirassol,2026-09-06,Brasileirao,Coritiba,Mirassol,0.673029710030434,0.6119488683815005,1,v1,0.0
-Brasileirao|2026-09-06|Internacional|Santos,2026-09-06,Brasileirao,Internacional,Santos,0.6460637103112655,0.6247946426460693,1,v1,0.0
-Brasileirao|2026-09-06|Corinthians|Chapecoense-SC,2026-09-06,Brasileirao,Corinthians,Chapecoense-SC,0.8435784639065523,0.7697478476815435,1,v1,0.0
-Brasileirao|2026-09-06|Botafogo RJ|Palmeiras,2026-09-06,Brasileirao,Botafogo RJ,Palmeiras,0.4950561219821593,0.4958863681940006,1,v1,-1.0
-Brasileirao|2026-09-06|Cruzeiro|Athletico-PR,2026-09-06,Brasileirao,Cruzeiro,Athletico-PR,0.6514981930167929,0.6959181552368521,1,v1,1.0
-Brasileirao|2026-09-06|Remo|Flamengo RJ,2026-09-06,Brasileirao,Remo,Flamengo RJ,0.2985744756775259,0.3300600987075407,1,v1,0.0
+Brasileirao|2026-09-06|Coritiba|Mirassol,2026-09-06,Brasileirao,Coritiba,Mirassol,0.673029710030434,0.6119488683815005,1,v1,
+Brasileirao|2026-09-06|Internacional|Santos,2026-09-06,Brasileirao,Internacional,Santos,0.6460637103112655,0.6247946426460693,1,v1,
+Brasileirao|2026-09-06|Corinthians|Chapecoense-SC,2026-09-06,Brasileirao,Corinthians,Chapecoense-SC,0.8435784639065523,0.7697478476815435,1,v1,
+Brasileirao|2026-09-06|Botafogo RJ|Palmeiras,2026-09-06,Brasileirao,Botafogo RJ,Palmeiras,0.4950561219821593,0.4958863681940006,1,v1,
+Brasileirao|2026-09-06|Cruzeiro|Athletico-PR,2026-09-06,Brasileirao,Cruzeiro,Athletico-PR,0.6514981930167929,0.6959181552368521,1,v1,
+Brasileirao|2026-09-06|Remo|Flamengo RJ,2026-09-06,Brasileirao,Remo,Flamengo RJ,0.2985744756775259,0.3300600987075407,1,v1,
 LigaMX|2026-09-06|Cruz Azul|Santos Laguna,2026-09-06,LigaMX,Cruz Azul,Santos Laguna,0.8657494787865565,0.834105685794308,1,v1,
 Brasileirao|2026-09-07|Vitoria|Gremio,2026-09-07,Brasileirao,Vitoria,Gremio,0.6153021739626848,0.6163153023746563,1,v1,
 MLS|2026-09-09|Philadelphia Union|FC Cincinnati,2026-09-09,MLS,Philadelphia Union,FC Cincinnati,0.6780464327518184,0.5885569470759954,0,v1-retired,
@@ -175,16 +175,16 @@ MLS|2026-09-10|Austin FC|Colorado Rapids,2026-09-10,MLS,Austin FC,Colorado Rapid
 MLS|2026-09-10|New York City|New England Revolution,2026-09-10,MLS,New York City,New England Revolution,0.7088439235965716,0.6741064793748629,0,v1-retired,0.0
 MLS|2026-09-10|Houston Dynamo|Real Salt Lake,2026-09-10,MLS,Houston Dynamo,Real Salt Lake,0.7020776857637394,0.6890629782236376,0,v1-retired,1.0
 LigaMX|2026-09-11|UNAM Pumas|Club Leon,2026-09-11,LigaMX,UNAM Pumas,Club Leon,0.7538890370905518,0.6984882185445938,1,v1,1.0
-Brasileirao|2026-09-12|Coritiba|Athletico-PR,2026-09-12,Brasileirao,Coritiba,Athletico-PR,0.5749044356764033,0.5748316093210957,1,v1,-1.0
+Brasileirao|2026-09-12|Coritiba|Athletico-PR,2026-09-12,Brasileirao,Coritiba,Athletico-PR,0.5749044356764033,0.5748316093210957,1,v1,
 LigaMX|2026-09-12|Necaxa|Puebla,2026-09-12,LigaMX,Necaxa,Puebla,0.7249362676375098,0.6697418374889825,1,v1,0.0
 LigaMX|2026-09-12|Atlante|Pachuca,2026-09-12,LigaMX,Atlante,Pachuca,0.423050271428861,0.4714785679014618,1,v1,0.0
 LigaMX|2026-09-12|Club Tijuana|Queretaro,2026-09-12,LigaMX,Club Tijuana,Queretaro,0.6970690131886357,0.6775875451567029,1,v1,0.0
-Brasileirao|2026-09-12|Atletico-MG|Fluminense,2026-09-12,Brasileirao,Atletico-MG,Fluminense,0.5915343183718225,0.5559071001088934,1,v1,1.0
-Brasileirao|2026-09-12|Gremio|Vasco,2026-09-12,Brasileirao,Gremio,Vasco,0.7179656345788433,0.6542882833716607,1,v1,0.0
-Brasileirao|2026-09-12|Chapecoense-SC|Internacional,2026-09-12,Brasileirao,Chapecoense-SC,Internacional,0.5133462054753724,0.5237118685366807,1,v1,0.0
-Brasileirao|2026-09-12|Palmeiras|Sao Paulo,2026-09-12,Brasileirao,Palmeiras,Sao Paulo,0.831948048263913,0.7805522868974939,1,v1,1.0
+Brasileirao|2026-09-12|Atletico-MG|Fluminense,2026-09-12,Brasileirao,Atletico-MG,Fluminense,0.5915343183718225,0.5559071001088934,1,v1,
+Brasileirao|2026-09-12|Gremio|Vasco,2026-09-12,Brasileirao,Gremio,Vasco,0.7179656345788433,0.6542882833716607,1,v1,
+Brasileirao|2026-09-12|Chapecoense-SC|Internacional,2026-09-12,Brasileirao,Chapecoense-SC,Internacional,0.5133462054753724,0.5237118685366807,1,v1,
+Brasileirao|2026-09-12|Palmeiras|Sao Paulo,2026-09-12,Brasileirao,Palmeiras,Sao Paulo,0.831948048263913,0.7805522868974939,1,v1,
 Brasileirao|2026-09-12|Botafogo RJ|Bragantino,2026-09-12,Brasileirao,Botafogo RJ,Bragantino,0.7183075183047055,0.6820022303817022,1,v1,
-Brasileirao|2026-09-13|Santos|Cruzeiro,2026-09-13,Brasileirao,Santos,Cruzeiro,0.5865555765667407,0.5152844150234667,1,v1,1.0
+Brasileirao|2026-09-13|Santos|Cruzeiro,2026-09-13,Brasileirao,Santos,Cruzeiro,0.5865555765667407,0.5152844150234667,1,v1,
 LigaMX|2026-09-12|Toluca|Atlas,2026-09-12,LigaMX,Toluca,Atlas,0.7871857478242147,0.7337274840386041,1,v1,
 LigaMX|2026-09-13|Cruz Azul|Club America,2026-09-13,LigaMX,Cruz Azul,Club America,0.6447630448525847,0.640200520589304,1,v1,1.0
 LigaMX|2026-09-13|Monterrey|Tigres UANL,2026-09-13,LigaMX,Monterrey,Tigres UANL,0.5403616029487346,0.5985569460788616,1,v1,-1.0
@@ -200,8 +200,8 @@ MLS|2026-09-13|Colorado Rapids|CF Montreal,2026-09-13,MLS,Colorado Rapids,CF Mon
 MLS|2026-09-13|Real Salt Lake|New York City,2026-09-13,MLS,Real Salt Lake,New York City,0.6172766621120713,0.5805395172201552,0,v1-retired,0.0
 MLS|2026-09-13|Los Angeles Galaxy|Seattle Sounders,2026-09-13,MLS,Los Angeles Galaxy,Seattle Sounders,0.6228577950073904,0.5860336039116065,0,v1-retired,-1.0
 MLS|2026-09-13|San Jose Earthquakes|Houston Dynamo,2026-09-13,MLS,San Jose Earthquakes,Houston Dynamo,0.6329311183592473,0.5647978882749969,0,v1-retired,1.0
-Brasileirao|2026-09-13|Mirassol|Vitoria,2026-09-13,Brasileirao,Mirassol,Vitoria,0.707356320604281,0.6436618815320225,1,v1,-1.0
-Brasileirao|2026-09-13|Flamengo RJ|Corinthians,2026-09-13,Brasileirao,Flamengo RJ,Corinthians,0.85844602884982,0.7988183561010602,1,v1,1.0
+Brasileirao|2026-09-13|Mirassol|Vitoria,2026-09-13,Brasileirao,Mirassol,Vitoria,0.707356320604281,0.6436618815320225,1,v1,
+Brasileirao|2026-09-13|Flamengo RJ|Corinthians,2026-09-13,Brasileirao,Flamengo RJ,Corinthians,0.85844602884982,0.7988183561010602,1,v1,
 LigaMX|2026-09-14|Santos Laguna|Juarez,2026-09-14,LigaMX,Santos Laguna,Juarez,0.6071018973133893,0.5831762828535155,1,v1,1.0
 LigaMX|2026-09-14|Guadalajara Chivas|UNAM Pumas,2026-09-14,LigaMX,Guadalajara Chivas,UNAM Pumas,0.663138109274251,0.6557186363747333,1,v1,1.0
 MLS|2026-09-13|Vancouver Whitecaps|Austin FC,2026-09-13,MLS,Vancouver Whitecaps,Austin FC,0.8859434931291834,0.7616065341960889,0,v1-retired,0.0
@@ -209,17 +209,17 @@ MLS|2026-09-13|Chicago Fire|New England Revolution,2026-09-13,MLS,Chicago Fire,N
 MLS|2026-09-14|San Diego FC|Philadelphia Union,2026-09-14,MLS,San Diego FC,Philadelphia Union,0.6682505316173668,0.5824951088229356,0,v1-retired,0.0
 Brasileirao|2026-09-14|Bahia|Remo,2026-09-14,Brasileirao,Bahia,Remo,0.7975117483902875,0.7854693102958369,1,v1,
 LigaMX|2026-09-15|Club Leon|Atl. San Luis,2026-09-15,LigaMX,Club Leon,Atl. San Luis,0.6313897199919436,0.6552035885893869,1,v1,1.0
-Brasileirao|2026-09-16|Botafogo RJ|Gremio,2026-09-16,Brasileirao,Botafogo RJ,Gremio,0.7418006469109021,0.7084061293289494,1,v1,1.0
-Brasileirao|2026-09-19|Remo|Santos,2026-09-19,Brasileirao,Remo,Santos,0.5567289437299953,0.5070883286623916,1,v1,0.0
-Brasileirao|2026-09-19|Atletico-MG|Chapecoense-SC,2026-09-19,Brasileirao,Atletico-MG,Chapecoense-SC,0.8516786559861189,0.7937703819625179,1,v1,-1.0
-Brasileirao|2026-09-19|Mirassol|Botafogo RJ,2026-09-19,Brasileirao,Mirassol,Botafogo RJ,0.6080503580662018,0.5732890688895059,1,v1,1.0
+Brasileirao|2026-09-16|Botafogo RJ|Gremio,2026-09-16,Brasileirao,Botafogo RJ,Gremio,0.7418006469109021,0.7084061293289494,1,v1,
+Brasileirao|2026-09-19|Remo|Santos,2026-09-19,Brasileirao,Remo,Santos,0.5567289437299953,0.5070883286623916,1,v1,
+Brasileirao|2026-09-19|Atletico-MG|Chapecoense-SC,2026-09-19,Brasileirao,Atletico-MG,Chapecoense-SC,0.8516786559861189,0.7937703819625179,1,v1,
+Brasileirao|2026-09-19|Mirassol|Botafogo RJ,2026-09-19,Brasileirao,Mirassol,Botafogo RJ,0.6080503580662018,0.5732890688895059,1,v1,
 Brasileirao|2026-09-19|Vasco|Coritiba,2026-09-19,Brasileirao,Vasco,Coritiba,0.6264810854830359,0.6320275594774137,1,v1,
-Brasileirao|2026-09-20|Vitoria|Cruzeiro,2026-09-20,Brasileirao,Vitoria,Cruzeiro,0.5323436547068203,0.5239026136844669,1,v1,0.0
-Brasileirao|2026-09-20|Corinthians|Fluminense,2026-09-20,Brasileirao,Corinthians,Fluminense,0.582199484312648,0.5133392418115835,1,v1,0.0
-Brasileirao|2026-09-20|Flamengo RJ|Bragantino,2026-09-20,Brasileirao,Flamengo RJ,Bragantino,0.8582384946996059,0.7941350729760163,1,v1,1.0
-Brasileirao|2026-09-20|Sao Paulo|Internacional,2026-09-20,Brasileirao,Sao Paulo,Internacional,0.7020481063259497,0.6529479960043572,1,v1,1.0
-Brasileirao|2026-09-20|Gremio|Palmeiras,2026-09-20,Brasileirao,Gremio,Palmeiras,0.3951447528931952,0.3959794324914126,1,v1,-1.0
-Brasileirao|2026-09-20|Athletico-PR|Bahia,2026-09-20,Brasileirao,Athletico-PR,Bahia,0.6593094567917382,0.5601692263826905,1,v1,1.0
+Brasileirao|2026-09-20|Vitoria|Cruzeiro,2026-09-20,Brasileirao,Vitoria,Cruzeiro,0.5323436547068203,0.5239026136844669,1,v1,
+Brasileirao|2026-09-20|Corinthians|Fluminense,2026-09-20,Brasileirao,Corinthians,Fluminense,0.582199484312648,0.5133392418115835,1,v1,
+Brasileirao|2026-09-20|Flamengo RJ|Bragantino,2026-09-20,Brasileirao,Flamengo RJ,Bragantino,0.8582384946996059,0.7941350729760163,1,v1,
+Brasileirao|2026-09-20|Sao Paulo|Internacional,2026-09-20,Brasileirao,Sao Paulo,Internacional,0.7020481063259497,0.6529479960043572,1,v1,
+Brasileirao|2026-09-20|Gremio|Palmeiras,2026-09-20,Brasileirao,Gremio,Palmeiras,0.3951447528931952,0.3959794324914126,1,v1,
+Brasileirao|2026-09-20|Athletico-PR|Bahia,2026-09-20,Brasileirao,Athletico-PR,Bahia,0.6593094567917382,0.5601692263826905,1,v1,
 LigaMX|2026-09-16|Puebla|Toluca,2026-09-16,LigaMX,Puebla,Toluca,0.3130156096136981,0.4282231435513111,1,v1,0.0
 LigaMX|2026-09-19|Juarez|Tigres UANL,2026-09-19,LigaMX,Juarez,Tigres UANL,0.3561142053558312,0.4711269243211016,1,v1,1.0
 LigaMX|2026-09-19|Atlas|UNAM Pumas,2026-09-19,LigaMX,Atlas,UNAM Pumas,0.4862281580889592,0.5637988214239876,1,v1,
